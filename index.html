@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudentFocus | Task Management</title>
+    <!-- Google Fonts for Professional Typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <!-- Header Section -->
+        <header>
+            <div class="brand">
+                <i class="fa-solid fa-chart-line"></i>
+                <h1>StudentFocus</h1>
+            </div>
+            <div class="date-display" id="currentDate"></div>
+        </header>
+
+        <!-- Dashboard / Stats -->
+        <div class="stats-bar">
+            <div class="stat-item">
+                <span class="stat-value" id="totalTasks">0</span>
+                <span class="stat-label">Total Tasks</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-value" id="completedTasks">0</span>
+                <span class="stat-label">Completed</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-value" id="progressBar">0%</span>
+                <span class="stat-label">Productivity</span>
+            </div>
+        </div>
+
+        <!-- Input Section -->
+        <div class="input-group">
+            <input type="text" id="taskInput" placeholder="What needs to be done?" autocomplete="off">
+            <select id="priorityInput">
+                <option value="low">Low Priority</option>
+                <option value="medium" selected>Medium Priority</option>
+                <option value="high">High Priority</option>
+            </select>
+            <input type="date" id="dateInput">
+            <button id="addBtn" class="btn-primary">
+                <i class="fa-solid fa-plus"></i> Add
+            </button>
+        </div>
+
+        <!-- Task List -->
+        <ul id="taskList" class="task-list">
+            <!-- Tasks will be injected here via JS -->
+        </ul>
+
+        <!-- Empty State (Hidden by default) -->
+        <div id="emptyState" class="empty-state hidden">
+            <i class="fa-solid fa-check-circle"></i>
+            <p>All caught up! Great job.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
